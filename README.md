@@ -8,6 +8,8 @@
 
 できたところ：出欠登録くらいまで
 
+その後、個人レポジトリ側で続きを開発してOSSとして公開しています：https://github.com/nay/circlendar
+
 ## 画面例（ダッシュボード）
 
 <img width="1410" height="1014" alt="スクリーンショット 2025-11-21 14 57 55" src="https://github.com/user-attachments/assets/a5a95a0d-0bac-487c-86c7-9746debe4f25" />
